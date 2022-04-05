@@ -13,6 +13,16 @@ Nuestro proyecto esta basado en realizar bebidas saborizadas y/o micheladas sin 
 
 Se hará en vasos desechables y llevará pitillo de colores y servilleta. 
 
+Deefinición problema una página.
+Objetivos: Una nueva página.
+  General
+  Específicos 3
+    Crear
+    Diseñar
+    Implementar
+	
+    Alcance:     Una nueva página.
+	
 
 
 
