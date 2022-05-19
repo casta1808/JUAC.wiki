@@ -3,9 +3,8 @@
                                                                       **MICHELADAS JUAS**
 
 
-Jhonatan Usuga 
-Andrés Castaño
-Sebastián Rodríguez
+## * Jhonatan Usuga 
+## * Andrés Castaño
 
 Nuestro proyecto esta basado en realizar bebidas saborizadas y/o micheladas sin alcohol. Estas estarían compuestas por los siguientes ingredientes:
 
