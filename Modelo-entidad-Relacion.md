@@ -1,0 +1,1 @@
+Falta el modelo de entidad relaciòn
