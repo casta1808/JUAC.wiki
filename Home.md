@@ -1,4 +1,4 @@
-  ![logo](https://github.com/casta1808/JUAC/blob/main/Bright%20Pink%20And%20Black%20Cloud%20Logo.png)                         
+                
 
                                                                       **MICHELADAS JU&AC**
 
@@ -12,7 +12,7 @@ Nuestro proyecto esta basado en realizar bebidas saborizadas y/o micheladas sin 
 
 Se hará en vasos desechables y llevará pitillo de colores y servilleta. 
 
-Deefinición problema una página.
+Definición problema una página.
 Objetivos: Una nueva página.
   General
   Específicos 3
