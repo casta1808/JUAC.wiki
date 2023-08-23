@@ -20,6 +20,7 @@ Decidimos ponerle el nombre con algo que nos identificará y en lo primero que p
 
 Misión:
 JU&AC es una empresa que refresca a sus clientes con una buena variedad de sabores y buenos precios para los gustos de cada uno de ellos.
+
 Visión: 
 Nos planteamos ser reconocidos mínimamente por el barrio para después ampliar nuestro negocio a más partes de Medellín, especialmente a los miradores para que los visitantes puedan llevarse una buena experiencia de cada lugar.
 
